@@ -49,7 +49,7 @@ for (const link of document.querySelectorAll('[data-platform]')) {
     link.textContent = 'Checking…';
     let url = link.href;
     try {
-      const response = await fetch('https://api.github.com/repos/pezzking/kubedog/releases/latest', {
+      const response = await fetch('https://api.github.com/repos/EagletLabs/kubedog/releases/latest', {
         signal: AbortSignal.timeout(4500), credentials: 'omit', referrerPolicy: 'no-referrer'
       });
       if (!response.ok) throw new Error();
@@ -57,7 +57,7 @@ for (const link of document.querySelectorAll('[data-platform]')) {
       const tag = release.tag_name;
       const name = 'kubedog-' + tag.slice(1) + '-' + link.dataset.platform;
       if (/^v\d+\.\d+\.\d+$/.test(tag) && release.assets.some(asset => asset.name === name)) {
-        url = 'https://github.com/pezzking/kubedog/releases/download/' + tag + '/' + name;
+        url = 'https://github.com/EagletLabs/kubedog/releases/download/' + tag + '/' + name;
       }
     } catch { /* Fall back to the release page. */ }
     link.textContent = label;
