@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superpowers · Kubedog</title>
+<meta name="description" content="Search Kubedog diagnostics for databases, storage, networking, delivery, security, observability, AI and cluster platforms.">
+<link rel="canonical" href="https://kubedog.eaglet.nl/superpowers/">
+<meta property="og:title" content="Superpowers · Kubedog">
+<meta property="og:description" content="Investigate a failing workload from your desktop, from the first warning to the logs.">
+<meta property="og:image" content="https://kubedog.eaglet.nl/images/overview.png">
+<link rel="icon" href="../images/icon.png">
+<link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script src="catalog.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../images/icon.png" width="38" height="38" alt="">Kubedog</a>
+<nav aria-label="Main"><a href="../#look">Tour</a><a href="../#tips">Features</a><a href="./" aria-current="page">Superpowers</a><a href="../#install">Install</a><a class="git" href="https://github.com/pezzking/kubedog">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main">
+
+<section class="hero directory">
+<div class="art" aria-hidden="true"></div>
+<div class="wrap intro">
+<div class="kicker">Kubedog integrations</div>
+<h1>Superpowers<em>.</em></h1>
+<p>Find the tools you run and see what Kubedog can check, from a stalled rollout to a growing queue of inference requests.</p>
+<a class="preview" href="#examples">See Superpowers in action ↓</a>
+</div>
+</section>
+<section class="wrap" aria-label="Superpowers catalog">
+<div class="filters" hidden>
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+<input id="search" type="search" aria-label="Search Superpowers" placeholder="Search tools or checks…" autocomplete="off"></label>
+<div class="categories" role="group" aria-label="Filter by category"><button aria-pressed="true">All</button></div>
+<p role="status"></p>
+</div>
+<div id="results">
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0"/></svg>Databases</h2>
+<div class="entries">
+<article id="postgres" data-keywords="cnpg postgresql"><h3>Postgres · CloudNativePG</h3><p>Check replication and backups. Request a backup, restart or switchover after confirmation.</p></article>
+<article id="elastic"><h3>Elasticsearch</h3><p>Inspect ECK cluster health and investigate shard allocation.</p></article>
+<article id="redis"><h3>Redis</h3><p>Inspect Redis and RedisFailover resources and their reported status.</p></article>
+<article id="mongodb"><h3>MongoDB</h3><p>Check the state reported by MongoDB operators.</p></article>
+<article id="datastores"><h3>Data stores</h3><p>Check mounted claims, Cassandra rack labels and ClickHouse shards and replicas.</p><p class="products">Cassandra, CockroachDB, ClickHouse, Milvus, IndentiaDB, Apache Jena Fuseki</p></article>
+<article id="kafka"><h3>Kafka · Strimzi</h3><p>Inspect Kafka clusters and topics managed by Strimzi.</p></article>
+<article id="rabbitmq"><h3>RabbitMQ</h3><p>Check broker clusters and queues reported by the operator.</p></article>
+<article id="pulsar"><h3>Apache Pulsar</h3><p>Locate Pulsar components and inspect their pods.</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>AI &amp; GPUs</h2>
+<div class="entries">
+<article id="vllm"><h3>vLLM</h3><p>Compare running and queued requests, tokens per second and GPU use by model server.</p></article>
+<article id="gpu"><h3>NVIDIA GPUs</h3><p>See which workloads hold GPUs and why a device claim is still waiting for allocation.</p></article>
+<article id="kserve" data-keywords="llminferenceservice"><h3>KServe</h3><p>Check inference services, failed model copies and serving runtimes.</p></article>
+<article id="inference"><h3>Inference servers</h3><p>Find model servers and routing components by image and check their pod status.</p><p class="products">Ollama, SGLang, Text Embeddings Inference (TEI), Triton, LMCache, llm-d</p></article>
+<article id="inferencepools" data-keywords="Gateway API Inference Extension"><h3>Inference pools</h3><p>Check pool selectors, matching pods and endpoint picker services.</p></article>
+<article id="kuberay"><h3>KubeRay</h3><p>Trace a Ray Serve application failure to the active Ray cluster when reported.</p></article>
+<article id="lws" data-keywords="LWS"><h3>LeaderWorkerSet</h3><p>Compare visible workers with the requested size of each group.</p></article>
+<article id="accelerators"><h3>NVIDIA components</h3><p>Find scheduler, operator and exporter pods and check their readiness.</p><p class="products">KAI Scheduler, Grove, Dynamo, DCGM Exporter, Network Operator, DRA, Confidential Computing Manager, NIM Operator</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Storage</h2>
+<div class="entries">
+<article id="silo"><h3>S3 storage</h3><p>Inspect in-cluster object stores. For gateway pods, see state, restarts and node placement. Hosted S3 is outside this view.</p><p class="products">Silo, MinIO, AIStor, Ceph RGW, SeaweedFS, RustFS, Garage, NooBaa, Zenko CloudServer, VersityGW, Cloudian HyperStore</p></article>
+<article id="ceph"><h3>Rook Ceph</h3><p>Inspect Ceph clusters, pools, filesystems and object stores.</p></article>
+<article id="longhorn"><h3>Longhorn</h3><p>Check volume health and inspect storage nodes.</p></article>
+<article id="backups"><h3>Backups</h3><p>Review Velero backup and restore results separately. Inspect Kasten policies.</p></article>
+<article id="snapshots"><h3>CSI snapshots</h3><p>Trace a snapshot to its source claim and check for errors before relying on its ready status.</p></article>
+<article id="linstor"><h3>LINSTOR · Piraeus</h3><p>Inspect satellite configurations and match storage classes by CSI provisioner.</p></article>
+<article id="trident" data-keywords="NetApp"><h3>Trident Operator</h3><p>Find Trident orchestrators and the storage classes using their CSI driver.</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6v6H9zM3 15h6v6H3zM15 15h6v6h-6zM12 9v3M6 15v-3h12v3"/></svg>Networking</h2>
+<div class="entries">
+<article id="netlab" data-keywords="dns network policy"><h3>Network Lab</h3><p>Find services without ready backends and inspect connectivity from a pod or your computer.</p></article>
+<article id="gateways" data-keywords="ingress openshift routes gateway api"><h3>Gateways</h3><p>Check gateway programming, HTTPRoute acceptance and unresolved references.</p></article>
+<article id="metallb"><h3>MetalLB</h3><p>Spot exhausted IP address pools and inspect layer 2 advertisements.</p></article>
+<article id="netservices"><h3>Network services</h3><p>Inspect DNS and ingress pods. Spot hostnames declared by multiple services or ingresses in ExternalDNS.</p><p class="products">CoreDNS, ExternalDNS, Traefik, NGINX Ingress, Cilium, Envoy Gateway, Istio</p></article>
+<article id="serviceplane"><h3>Service runtimes</h3><p>Check the pods running messaging, identity and service mesh components.</p><p class="products">NATS, Dapr, SPIFFE / SPIRE, Linkerd</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 4v6q-1 7-9 10-8-3-9-10V6zM8 12l3 3 5-6"/></svg>Security</h2>
+<div class="entries">
+<article id="vault" data-keywords="hashicorp"><h3>Vault &amp; OpenBao</h3><p>Check active server labels by StatefulSet and see when missing labels leave leadership uncertain.</p></article>
+<article id="certs"><h3>Certificates</h3><p>Follow a stalled cert-manager request through its issuer, order and challenge.</p></article>
+<article id="secrets"><h3>External Secrets</h3><p>Check synchronization status and inspect the associated secret stores.</p></article>
+<article id="policies"><h3>Policies</h3><p>Review policy reports and constraints for Kyverno and Gatekeeper.</p></article>
+<article id="runtimepolicy"><h3>Runtime security</h3><p>Locate security components and check reported Trivy scan counts.</p><p class="products">OPA (Open Policy Agent), Trivy, Falco</p></article>
+<article id="security" data-keywords="rbac"><h3>Security</h3><p>Review workload risks and inspect access permissions.</p></article>
+<article id="aqua"><h3>Aqua Security</h3><p>Connect an Aqua console through Special monitoring to investigate security findings.</p></article>
+<article id="dex"><h3>Dex</h3><p>Inspect Dex settings and configured login connectors when accessible.</p></article>
+<article id="keycloak"><h3>Keycloak</h3><p>Inspect Keycloak instances and realm imports.</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>Observability</h2>
+<div class="entries">
+<article id="incident"><h3>Incident Room</h3><p>Compare changes, errors and warnings across clusters. Enable the optional AI Agent to track persistent failures.</p></article>
+<article id="needs"><h3>Needs a look</h3><p>Start with findings across enabled Superpowers and open the affected resources.</p></article>
+<article id="prom" data-keywords="monitoring alertmanager"><h3>Prometheus</h3><p>Review alerts and inspect ServiceMonitor, PodMonitor and PrometheusRule resources.</p></article>
+<article id="grafana"><h3>Nodes · Grafana</h3><p>Connect Grafana in Special monitoring to inspect node metrics.</p></article>
+<article id="telemetry"><h3>Telemetry</h3><p>Identify collectors and backends by image and inspect their pod health.</p><p class="products">OpenTelemetry Collector, Grafana, Loki, Tempo, Jaeger, kube-state-metrics</p></article>
+<article id="elasticstack"><h3>Elastic observability</h3><p>Check for failed Elasticsearch associations in ECK resources.</p><p class="products">Kibana, APM Server, Agent, Beat, Logstash</p></article>
+<article id="hive"><h3>Pod Hive</h3><p>Group pods by namespace or node and spot unhealthy pods in the grid.</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h12m-4-4 4 4-4 4m10 8H9m4-4-4 4 4 4M3 16h3v4H3zM18 4h3v4h-3z"/></svg>Delivery</h2>
+<div class="entries">
+<article id="argo" data-keywords="argocd gitops"><h3>Argo CD</h3><p>Compare sync and health to find applications that are deployed but unhealthy.</p></article>
+<article id="flux" data-keywords="gitops helm"><h3>Flux</h3><p>Trace a blocked reconciliation through dependencies to a failed or suspended resource.</p></article>
+<article id="tekton"><h3>Tekton</h3><p>Find the failed step in a Tekton pipeline run.</p></article>
+<article id="rollouts"><h3>Argo Rollouts</h3><p>Distinguish paused rollouts from failed analysis metrics and inspect related ReplicaSets.</p></article>
+<article id="flagger"><h3>Flagger</h3><p>Review canary status and associated metrics and alerts.</p></article>
+<article id="knative"><h3>Knative Serving</h3><p>Check traffic shares across revisions and identify services scaled to zero.</p></article>
+<article id="releases"><h3>Releases</h3><p>Compare the running image with its previous version and see who manages the rollout.</p></article>
+<article id="deliverytools"><h3>Registry &amp; delivery</h3><p>Check image pull failures and trace Harbor routes to services and matching pods.</p><p class="products">Harbor, Spegel, vCluster, Goldilocks</p></article>
+</div></section>
+<section class="group"><h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v7H3zM3 14h18v7H3zM6 6.5h2M6 17.5h2"/></svg>Platforms</h2>
+<div class="entries">
+<article id="rancher"><h3>Rancher</h3><p>Find servers and agents, or connect an external Rancher server in Settings for the selected cluster.</p></article>
+<article id="openshift"><h3>OpenShift</h3><p>Inspect cluster versions and operator conditions.</p></article>
+<article id="autoscaling" data-keywords="cluster autoscaler hpa"><h3>Autoscaling</h3><p>Compare node capacity and Karpenter NodePool limits with current usage.</p></article>
+<article id="keda"><h3>KEDA</h3><p>Inspect ScaledObjects, ScaledJobs and trigger authentication resources.</p></article>
+<article id="kueue"><h3>Kueue</h3><p>Check workload admission, quota and eviction across queues.</p></article>
+<article id="kubevirt"><h3>KubeVirt</h3><p>Match virtual machines to their instances and identify intentionally stopped VMs.</p></article>
+<article id="crossplane"><h3>Crossplane</h3><p>Inspect providers and composite resource definitions.</p></article>
+<article id="proxmox"><h3>Proxmox</h3><p>Inspect the infrastructure behind a cluster using a configured Proxmox connection.</p></article>
+<article id="platformtools"><h3>Platform tools</h3><p>Check readiness and restarts for developer portal and cost monitoring pods.</p><p class="products">Backstage, OpenCost, Kubecost</p></article>
+<article id="readiness"><h3>Readiness</h3><p>See which checks passed, which failed and which still need evidence.</p></article>
+<article id="shell"><h3>Shell</h3><p>Open a terminal for the selected cluster context.</p></article>
+
+</div></section></div>
+<div class="empty" hidden><h2>No matches</h2><button>Clear search and filters</button></div>
+</section>
+<section class="deep wrap examples" id="examples">
+<div><div class="kicker">In the app</div><h2>From a warning to the cause.</h2>
+<p>Network Lab flags a service with no working backends. Readiness separates failed checks from checks that haven’t run yet.</p>
+<p>Open Settings → Superpowers to choose Auto, On or Off. Kubedog remembers your choices for the cluster or combination of clusters you have open.</p>
+<a href="https://github.com/pezzking/kubedog/blob/main/docs/FEATURES.md">Read the feature guide ↗</a></div>
+<div><a href="netlab.png"><img src="netlab.png" loading="lazy" alt="Network Lab reports a service without ready backends">Network Lab ↗</a>
+<a href="readiness.png"><img src="readiness.png" loading="lazy" alt="Readiness lists checks and explains which evidence is missing">Readiness ↗</a></div>
+</section>
+</main>
+<footer class="wrap bar"><a class="brand" href="../"><img src="../images/icon.png" alt="" width="30" height="30">Kubedog</a>
+<a href="https://github.com/pezzking/kubedog">GitHub</a><a href="https://github.com/pezzking/kubedog/blob/main/LICENSE">Apache 2.0</a><a href="https://github.com/pezzking/kubedog/blob/main/THIRD-PARTY.md">Credits</a></footer>
+</body></html>

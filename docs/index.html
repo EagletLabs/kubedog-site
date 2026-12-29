@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubedog · A desktop client for Kubernetes</title>
+<meta name="description" content="Find failing workloads, compare pod logs and trace network issues across Kubernetes clusters. An open-source desktop client for macOS, Windows and Linux.">
+<link rel="canonical" href="https://kubedog.eaglet.nl/">
+<meta property="og:title" content="Kubedog · Kubernetes at a glance">
+<meta property="og:description" content="Investigate a failing workload from your desktop, from the first warning to the logs.">
+<meta property="og:image" content="https://kubedog.eaglet.nl/images/overview.png">
+<link rel="icon" href="images/icon.png">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="images/icon.png" width="38" height="38" alt="">Kubedog</a>
+<nav aria-label="Main"><a href="#look">Tour</a><a href="#tips">Features</a><a href="superpowers/">Superpowers</a><a href="#install">Install</a><a class="git" href="https://github.com/pezzking/kubedog">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main">
+<section class="hero">
+<div class="art" aria-hidden="true"></div>
+<div class="wrap intro">
+<a class="tag" href="https://github.com/pezzking/kubedog/releases/latest"><i></i>Open source <b>·</b> Apache 2.0 <span>↗</span></a>
+<h1>Kubernetes <em>at a glance.</em></h1>
+<p>Trace failures across clusters from one desktop app. Explore <a href="superpowers/">Superpowers</a> for Postgres, NVIDIA GPUs, Argo CD and more.</p>
+<div class="actions"><a class="btn primary" href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download Kubedog</a>
+<a class="btn" id="watch" href="video/kubedog.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8Z"/></svg>Watch tour <small>0:50</small></a></div>
+<div class="systems">macOS <b>·</b> Windows <b>·</b> Linux</div>
+</div>
+<div class="showcase wrap" id="look">
+<div class="window">
+<div class="chrome"><div aria-hidden="true"><i></i><i></i><i></i></div><span>Kubedog &nbsp; / &nbsp; <strong id="screen">Workloads</strong></span><a id="zoom" href="images/overview.png" aria-label="Open full-size screenshot" title="Open full-size screenshot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a></div>
+<a id="picture" href="images/overview.png"><img id="shot" fetchpriority="high" src="images/overview.png" alt="Workloads overview showing a failing worker deployment and its recent warning"></a>
+</div>
+<div class="choices" aria-label="Product screenshots">
+<a href="images/overview.png" aria-current="true" data-caption="Start with the failing deployment and its most recent warning.">Workloads</a>
+<a href="images/detail.png" data-caption="Check container health, resource usage and connections for a single pod.">Pod details</a>
+<a href="images/logs.png" data-caption="Filter by severity or search for a phrase while keeping nearby log lines visible.">Logs</a>
+<a href="images/netpol.png" data-caption="See which connections network policies allow between pods.">Network policies</a>
+<a href="images/incident.png" data-caption="Investigate a failure alongside changes and warnings across clusters.">Incident Room</a>
+</div>
+<p class="caption" aria-live="polite">Start with the failing deployment and its most recent warning.</p>
+</div>
+</section>
+<section id="tips" class="wrap block">
+<div class="kicker">Inside Kubedog</div><h2>Follow a failure back to its source.</h2>
+<div class="features">
+<article><div class="mini"><kbd>⌘</kbd><kbd>K</kbd></div><h3>Jump across clusters</h3><p>Find a resource by name with Cmd+K or Ctrl+K. Combine filters to narrow the list to a namespace, a status or a restart count.</p></article>
+<article><div class="mini lines" aria-hidden="true"><i></i><i></i><i></i></div><h3>Compare up to four pods</h3><p>Select pods and open Logs. Scroll through them together or merge the streams by time to see which error came first.</p></article>
+<article><div class="mini"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 5 7v8q0 8 11 14 11-6 11-14V7Z M11 15l4 4 7-8"/></svg></div><h3>Review changes first</h3><p>Check the cluster and affected resources before confirming a change. Lock a cluster when you only need to inspect it.</p></article>
+</div>
+<div class="deep">
+<div><div class="kicker">Superpowers</div><h2>What’s running on your cluster?</h2>
+<p>Check whether a Postgres backup is usable, why a certificate is stuck or which workloads have GPUs. Choose Auto, On or Off under Settings → Superpowers.</p>
+<a href="superpowers/">Explore all Superpowers <span>↗</span></a></div>
+<div class="stack">
+<div><b>Delivery</b>Argo CD · Flux · Tekton</div>
+<div><b>Storage</b>Longhorn · Rook Ceph · MinIO</div>
+<div><b>Security</b>Vault · OpenBao · Kyverno</div>
+<div><b>Inference</b>vLLM · KServe · NVIDIA GPUs</div>
+<div><b>Platforms</b>OpenShift · Rancher · KubeVirt</div>
+</div></div>
+</section>
+<section id="install" class="block"><div class="wrap">
+<div class="kicker">Get started</div><h2>Install Kubedog</h2>
+<p>Use your existing <code>kubectl</code> or <code>oc</code>. The Windows installer includes <code>kubectl</code>.</p>
+<div class="downloads">
+<article><h3>macOS</h3><p>Apple silicon</p><p>Open the notarized disk image and drag Kubedog to Applications.</p><a class="btn" data-platform="macos-arm64.dmg" href="https://github.com/pezzking/kubedog/releases/latest">Download DMG ↗</a></article>
+<article><h3>Windows</h3><p>x64 and ARM64</p><p>One unsigned installer for both architectures. No administrator access needed.</p><a class="btn" data-platform="windows-setup.exe" href="https://github.com/pezzking/kubedog/releases/latest">Download installer ↗</a></article>
+<article><h3>Linux</h3><p>AMD64 and ARM64</p><p>Choose the archive for your CPU. Requires a desktop and glibc 2.28 or newer.</p><div class="linux"><a class="btn" data-platform="linux-amd64.tar.gz" href="https://github.com/pezzking/kubedog/releases/latest">AMD64 ↗</a><a class="btn" data-platform="linux-arm64.tar.gz" href="https://github.com/pezzking/kubedog/releases/latest">ARM64 ↗</a></div></article>
+</div>
+<div class="brew"><span>Homebrew</span><code>brew install --cask pezzking/tap/kubedog-app</code><button hidden id="copy">Copy</button></div>
+<div class="links"><a href="https://github.com/pezzking/kubedog/releases/latest">Release notes &amp; checksums ↗</a><a href="https://github.com/pezzking/kubedog#first-start">First start ↗</a><a href="https://github.com/pezzking/kubedog#without-internet-air-gapped">Air-gapped setup ↗</a></div>
+</div></section>
+</main>
+<footer class="wrap bar"><a class="brand" href="./"><img src="images/icon.png" alt="" width="30" height="30">Kubedog</a>
+<a href="https://github.com/pezzking/kubedog">GitHub</a><a href="https://github.com/pezzking/kubedog/blob/main/LICENSE">Apache 2.0</a><a href="https://github.com/pezzking/kubedog/blob/main/THIRD-PARTY.md">Credits</a></footer>
+<dialog aria-label="Kubedog video tour"><form method="dialog"><button>Close ×</button></form>
+<video controls playsinline preload="none" poster="video/poster.jpg" aria-label="Kubedog on a sample cluster"><source src="video/kubedog.mp4" type="video/mp4"></video></dialog>
+</body></html>
